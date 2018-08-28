@@ -1,4 +1,4 @@
-
+```python
 from math import log10
 
 def print_magic_numbers(range_=None):
@@ -41,3 +41,4 @@ def main():
 
 if __name__ == '__main__':
     main()
+```
