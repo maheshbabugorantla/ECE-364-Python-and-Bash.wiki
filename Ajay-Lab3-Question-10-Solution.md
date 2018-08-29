@@ -54,4 +54,4 @@ if __name__ == '__main__':
     main()
 ```
 
-Run the above script as python truncatable_prime.py 2 3 5 7 23 29 31 37 53 59 71 73 79 233 239 293 311 313 317 373 379 593 599 73939133 4 9 16 25 100
+Run the above script as `python truncatable_prime.py 2 3 5 7 23 29 31 37 53 59 71 73 79 233 239 293 311 313 317 373 379 593 599 73939133 4 9 16 25 100`
